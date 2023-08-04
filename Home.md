@@ -9,7 +9,7 @@ We welcome contributions in the form of Issues and Pull Requests (PRs).
 
 Pull Request Checklist
 ----------------------
-[ ] The new code has been tested.
-[ ] There is documentation, if needed.
-[ ] The CHANGELOG has been updated, if needed.
-[ ] Relevant parties are agreed on whether this is a 'merge', 'squash', or 'rebase', and asked not to hit the Big Green Button until this is clear.
+1. [ ] The new code has been tested.
+2. [ ] There is documentation, if needed.
+3. [ ] The CHANGELOG has been updated, if needed.
+4. [ ] Relevant parties are agreed on whether this is a 'merge', 'squash', or 'rebase', and asked not to hit the Big Green Button until this is clear.
