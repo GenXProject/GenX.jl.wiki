@@ -13,3 +13,4 @@ Pull Request Checklist
 2. [ ] There is documentation, if needed.
 3. [ ] The CHANGELOG has been updated, if needed.
 4. [ ] Relevant parties are agreed on whether this is a 'merge', 'squash', or 'rebase', and asked not to hit the Big Green Button until this is clear.
+5. [ ] The merge message should be edited to be clear and descriptive.
